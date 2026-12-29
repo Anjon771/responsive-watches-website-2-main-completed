@@ -1,44 +1,23 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
-
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.css">
-
-      <!--=============== SWIPER CSS ===============-->
-      <link rel="stylesheet" href="">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Responsive wacthes website - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home">
-            
-         </section>
-      </main>
-
-      <!--=============== GSAP ===============-->
-      <script src=""></script>
-
-      <!--=============== SWIPER JS ===============-->
-      <script src=""></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baume | Three small-second watches</title>
+<meta name="description" content="Three watches on a page that moves sideways, with a live clock and a tool to see the watch at its real size on your wrist.">
+<link rel="icon" href="img/black.webp">
+<link rel="preload" href="fonts/head.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="#p0">Baume</a><div class="ticks" id="ticks" role="group" aria-label="Screens"></div></header>
+<main id="rail" tabindex="-1">
+  <section id="p0" class="open"><div class="face" aria-hidden="true"><i class="hh" id="hh"></i><i class="mm" id="mm"></i><i class="ss" id="ss"></i></div><h1><span id="now">It is now</span><b id="clock"></b></h1><p>Three watches with a small second hand, and nothing on them you don't need.</p><button class="btn" type="button" data-to="1">See the first one</button></section>
+  <section id="p1" class="w black"><h2>Black</h2><img src="img/black.webp" alt="Baume watch, black" width="600" height="1186"><div class="tx"><p>Black dial, black leather. It goes with everything, which is the point.</p><p class="pr">$620</p><button class="btn" type="button" data-w="0" aria-pressed="false">Try it on</button></div></section><section id="p2" class="w copper"><h2>Copper</h2><img src="img/copper.webp" alt="Baume watch, copper" width="600" height="1186"><div class="tx"><p>Warm case, grey cloth strap, and a second dial that counts the date.</p><p class="pr">$620</p><button class="btn" type="button" data-w="1" aria-pressed="false">Try it on</button></div></section><section id="p3" class="w white"><h2>White</h2><img src="img/white.webp" alt="Baume watch, white" width="600" height="1186"><div class="tx"><p>The easiest one to read, day or night.</p><p class="pr">$620</p><button class="btn" type="button" data-w="2" aria-pressed="false">Try it on</button></div></section>
+  <section id="p4" class="fit"><div class="arm" id="arm" aria-hidden="true"><i class="wrist"></i><img id="fw" src="img/black.webp" alt=""></div><div class="tx"><h2>Real size</h2><p>Hold a bank card against this outline and drag until they match. Then the watch on the arm is as big as the one in the box.</p><div class="card" id="card"><span>Bank card</span></div>
+    <label for="cal">Match the card</label><input type="range" id="cal" min="170" max="440" value="320"><label for="wr">Your wrist <output id="wo"></output></label><input type="range" id="wr" min="130" max="210" value="170"><div class="choose" id="choose" role="group" aria-label="Watch"></div><p id="fit" role="status"></p></div></section>
+  <section id="p5" class="last"><h2>One, not three</h2><p id="sum"></p><button class="btn" id="keep" type="button">Put it aside for me</button><p id="kept" role="status"></p><p class="by"><a href="https://github.com/Anjon771">Redesigned by Anjon</a>. A demo, so nothing is sold here.</p></section>
+</main>
+<script src="script.js"></script>
+</body>
 </html>
